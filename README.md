@@ -37,6 +37,16 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 npm run build
 ```
 
+## 🌐 Deployment
+
+Ready to deploy? Check out [DEPLOYMENT.md](./DEPLOYMENT.md) for quick deploy guides to:
+- Vercel (one-click deploy)
+- Netlify (one-click deploy)
+- GitHub Pages (automated via Actions)
+- Railway, Render, Cloudflare Pages
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/daniellim051000/prasarana-bus-dashboard)
+
 ## 🔧 Technical Stack
 
 - **React 18** - UI framework
